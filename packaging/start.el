@@ -1,7 +1,10 @@
-;;; start.el --- Isolated startup for portable releases -*- lexical-binding: t; -*-
+;;; start.el --- Isolated startup for portable releases -*- lexical-binding: t; no-byte-compile: t; -*-
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
 ;;; Commentary:
+
+;; This is a source-only command-line script.  Package installers that
+;; recurse into packaging/ should compile only the actual libraries.
 
 ;; Loaded only by a dedicated launcher.  The Store calls the regular
 ;; reader command inside the user's Emacs and never runs this file.

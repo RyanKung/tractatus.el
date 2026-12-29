@@ -1,7 +1,10 @@
-;;; smoke.el --- Exercise the unpacked reader in a disposable profile -*- lexical-binding: t; -*-
+;;; smoke.el --- Exercise the unpacked reader in a disposable profile -*- lexical-binding: t; no-byte-compile: t; -*-
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
 ;;; Commentary:
+
+;; This is a source-only command-line script.  Package installers that
+;; recurse into packaging/ should compile only the actual libraries.
 
 ;; Load after startup, never inside an interactive user session.  The test
 ;; edits a temporary copy of the reading, then exits with the test status.

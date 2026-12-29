@@ -1,7 +1,7 @@
 ;;; lispm-tractatus.el --- Read the Tractatus inside LispM -*- lexical-binding: t; -*-
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
-;; Version: 0.1.1
+;; Version: 0.1.2
 ;; Author: Ryan Kung
 ;; Package-Requires: ((emacs "30.1") (lispm-ui "0.14.5"))
 ;; Keywords: multimedia, hypermedia
@@ -45,7 +45,7 @@
   "Diagram currently accepting mouse events, or nil on a terminal.")
 
 (defvar-local lispm-tractatus--dimensions nil
-  "Last rendered width and height, in pixels or terminal cells.")
+  "Last rendered width, height and flag for pixel-based illustration.")
 
 (defun lispm-tractatus--language ()
   "Resolve a manual choice, otherwise use the host's language."
@@ -777,9 +777,15 @@ MARGIN and GAP surround the figure of SIZE in the WIDE layout."
 ;;;; A single buffer with a resizable illustration and live text
 
 (defun lispm-tractatus--measure (window)
-  "Measure WINDOW in pixels, or in text cells on a terminal."
-  (let ((gui (display-graphic-p)))
-    (cons (window-body-width window gui) (window-body-height window gui))))
+  "Return WINDOW's width, height and whether its frame can draw SVG.
+Measure in text cells on a terminal or a graphical frame without SVG.
+Cache the unit flag with the dimensions so a display change redraws
+even if the numerical width and height happen to match."
+  (let* ((frame (window-frame window))
+         (pixels (and (display-graphic-p frame) (not (lispm-ui-tty-p frame)))))
+    (list (window-body-width window pixels)
+          (window-body-height window pixels)
+          pixels)))
 
 (defun lispm-tractatus--resize (window)
   "Reflow a changed WINDOW once, keeping the same world and passage."
@@ -944,13 +950,13 @@ MARGIN and GAP surround the figure of SIZE in the WIDE layout."
          (size (lispm-tractatus--measure target))
          (width (car size))
          (r lispm-tractatus--reading)
-         (gui (and (display-graphic-p) (not (lispm-ui-tty-p))))
+         (gui (nth 2 size))
          (inhibit-read-only t)
          (lispm-ui-current-palette
           (or lispm-ui-current-palette
               (lispm-ui-derive-palette "#ffffff" "#202529" "#666666" "#0b7776"))))
     (setq lispm-tractatus--dimensions size)
-    (when gui (lispm-tractatus--paper))
+    (if gui (lispm-tractatus--paper) (lispm-tractatus--reset-paper))
     (setq-local header-line-format (list (lispm-tractatus--header width))
                 mode-line-format
                 (unless gui
@@ -961,7 +967,7 @@ MARGIN and GAP surround the figure of SIZE in the WIDE layout."
                         "    " (lispm-tractatus--path-id (lispm-tractatus--path)))))
     (atomic-change-group
       (erase-buffer)
-      (if gui (lispm-tractatus--insert-graphic width (cdr size))
+      (if gui (lispm-tractatus--insert-graphic width (cadr size))
         (insert "  " (lispm-tractatus--tools width) "\n")
         (lispm-tractatus--insert-terminal width)))
     (goto-char (point-min))

@@ -1,2 +1,4 @@
 /dist/
 *.elc
+/.deps/
+__pycache__/

@@ -1,0 +1,52 @@
+name: FreeBSD package
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  freebsd:
+    name: Build and install on FreeBSD 15 amd64
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: LispMachineLab/lispm-ui
+          ref: 4fbdfbb0f339911fc635767a6dff5ca15dc7051f
+          path: .deps/ui
+          persist-credentials: false
+      - name: Assemble portable reader
+        run: LISPM_UI="$PWD/.deps/ui" python3 packaging/build.py unix
+      - name: Create and test the package in a FreeBSD VM
+        uses: vmactions/freebsd-vm@6039daf7922cbb2e6f15e364505b13e777a06c45
+        with:
+          release: '15'
+          usesh: true
+          mem: 4096
+          sync: rsync
+          prepare: |
+            pkg install -y emacs
+          run: |
+            set -eu
+            freebsd-version
+            sh packaging/freebsd.sh
+            pkg add dist/tractatus-*.pkg
+            pkg info -d tractatus | grep 'emacs-'
+            smoke="$PWD/packaging/smoke.el"
+            export HOME="$(mktemp -d)"
+            cd "$HOME"
+            /usr/local/bin/tractatus --batch -l "$smoke"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: freebsd
+          path: dist/*.pkg
+          if-no-files-found: error

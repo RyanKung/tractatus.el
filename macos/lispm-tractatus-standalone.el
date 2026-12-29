@@ -1,4 +1,4 @@
-;;; lispm-tractatus-standalone.el --- macOS reader window -*- lexical-binding: t; -*-
+;;; lispm-tractatus-standalone.el --- Standalone reader window -*- lexical-binding: t; -*-
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 
 ;;; Commentary:

@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: Windows
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    name: Portable reader on Windows x64
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Check out Tractatus
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      # Keep the SDK identical to the revision used for distribution.
+      - name: Check out LispM UI
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: LispMachineLab/lispm-ui
+          ref: 4fbdfbb0f339911fc635767a6dff5ca15dc7051f
+          path: .deps/ui
+          persist-credentials: false
+
+      - name: Verify GNU Emacs and build the portable ZIP
+        run: |
+          # Pin the full distribution with SVG and XML libraries.
+          # Digest from https://ftp.gnu.org/gnu/emacs/windows/emacs-30/emacs-30.2-sha256sum.txt
+          $zip = Join-Path $env:RUNNER_TEMP 'emacs-30.2.zip'
+          $digest = '414d3a1a21147af257ebd98bdd15976fdcb5ed0563f6de89f76d4a4b5dad9c72'
+          Invoke-WebRequest "https://ftp.gnu.org/gnu/emacs/windows/emacs-30/emacs-30.2.zip" -OutFile $zip -MaximumRetryCount 3
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $digest) {
+            throw 'GNU Emacs 30.2 ZIP checksum mismatch'
+          }
+          $env:LISPM_UI = "$PWD/.deps/ui"
+          python packaging/build.py windows --runtime $zip
+
+      - name: Launch the unpacked reader from a path with spaces
+        run: |
+          # Test the distributed entry point without the source tree as its working directory.
+          $destination = Join-Path $env:RUNNER_TEMP 'Reader with spaces'
+          Expand-Archive -LiteralPath 'dist/Tractatus-0.1.2-windows-x64.zip' -DestinationPath $destination
+          $launcher = Join-Path $destination 'Tractatus/Tractatus.cmd'
+          $smoke = Join-Path $PWD 'packaging/smoke.el'
+          Set-Location $env:RUNNER_TEMP
+          & $launcher --batch -l $smoke
+
+      - name: Run ERT with the bundled Emacs
+        run: |
+          # Load each test suite explicitly so Windows does not need make or a Unix shell.
+          $emacs = Join-Path $env:RUNNER_TEMP 'Reader with spaces/Tractatus/runtime/bin/emacs.exe'
+          $suites = Get-ChildItem -Path test -Filter '*-test.el' -File | Sort-Object Name
+          if (!$suites) { throw 'No ERT suites found' }
+          $loads = foreach ($suite in $suites) { '-l'; $suite.FullName }
+          & $emacs -Q --batch -L .deps/ui -L . -L test @loads -f ert-run-tests-batch-and-exit

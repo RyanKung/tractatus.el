@@ -1,7 +1,7 @@
 ;; LispM UI manifest. Only the app's entry point adjusts frame defaults.
 (:name "Tractatus"
  :bundle-id "com.github.ryankung.tractatus"
- :version "0.1.1"
+ :version "0.1.2"
  :entry lispm-tractatus-standalone
  :entry-file "lispm-tractatus-standalone.el"
  :files ("../lispm-tractatus.el" "../lispm-tractatus-book.el"

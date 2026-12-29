@@ -240,6 +240,35 @@
        (should (equal (lispm-tractatus-integration--counts) '(0 0)))
        (should-not (lispm-tractatus--on-p lispm-tractatus--reading "BBAAAA" 31))))))
 
+(ert-deftest lispm-tractatus-integration-graphical-frame-without-svg ()
+  "Use text cells and release old image controls on an SVG-less frame."
+  (lispm-tractatus-integration--session
+   (lambda ()
+     (let* ((window (selected-window))
+            (frame (window-frame window))
+            (initial (copy-tree face-remapping-alist))
+            (svg t))
+       (cl-letf (((symbol-function 'display-graphic-p)
+                  (lambda (&optional target) (eq (or target frame) frame)))
+                 ((symbol-function 'lispm-ui-tty-p)
+                  (lambda (&optional target) (and (eq target frame) (not svg))))
+                 ((symbol-function 'window-body-width)
+                  (lambda (_window &optional pixels) (if pixels 960 96)))
+                 ((symbol-function 'window-body-height)
+                  (lambda (_window &optional pixels) (if pixels 640 32))))
+         (should (equal (lispm-tractatus--measure window) '(960 640 t)))
+         (setq lispm-tractatus--inks '(:ink "#000000")
+               lispm-tractatus--remaps
+               (list (face-remap-add-relative 'default :weight 'bold))
+               svg nil)
+         (lispm-tractatus-render window)
+         (should (equal lispm-tractatus--dimensions '(96 32 nil)))
+         (should-not lispm-tractatus--drawing-now)
+         (should-not lispm-tractatus--inks)
+         (should (equal initial face-remapping-alist))
+         (should (string-search "The world is everything that is the case."
+                                (buffer-string))))))))
+
 (ert-deftest lispm-tractatus-integration-reading-measures ()
   "Keep both the picture and text inside each supported window width."
   (dolist (width '(320 530 815 830 831 900 1230 1800))

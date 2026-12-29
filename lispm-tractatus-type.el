@@ -32,6 +32,13 @@
   "Return the color of ink NAME for the current page."
   (plist-get lispm-tractatus--inks name))
 
+(defun lispm-tractatus--reset-paper ()
+  "Release the illustrated page's face overrides before text rendering."
+  (mapc #'face-remap-remove-relative lispm-tractatus--remaps)
+  (setq lispm-tractatus--remaps nil
+        lispm-tractatus--inks nil
+        lispm-tractatus--families nil))
+
 (defun lispm-tractatus--paper ()
   "Match the reading surface to the drawing without changing the host."
   (unless lispm-tractatus--families
@@ -44,8 +51,10 @@
              '((roman "Baskerville" "Georgia" "Libertinus Serif" "DejaVu Serif")
                (sans "Helvetica Neue" "Helvetica" "Arial" "DejaVu Sans")
                (mono "Menlo" "Consolas" "DejaVu Sans Mono")
-               (zh "Songti SC" "Noto Serif CJK SC" "PingFang SC")
-               (ja "Hiragino Mincho ProN" "Noto Serif CJK JP" "Hiragino Sans"))))))
+               (zh "Songti SC" "Noto Serif CJK SC" "PingFang SC"
+                   "Microsoft YaHei" "SimSun")
+               (ja "Hiragino Mincho ProN" "Noto Serif CJK JP" "Hiragino Sans"
+                   "Yu Mincho" "Yu Gothic" "Meiryo"))))))
   (let ((inks (lispm-tractatus--colors)))
     (unless (equal inks lispm-tractatus--inks)
       (mapc #'face-remap-remove-relative lispm-tractatus--remaps)

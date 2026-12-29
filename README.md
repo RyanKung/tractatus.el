@@ -1,6 +1,8 @@
-# Tractatus for LispM
+# Tractatus for Emacs
 
 Read all 526 propositions of Wittgenstein’s *Tractatus Logico-Philosophicus* alongside one editable diagram. Cut an arrow six levels down, turn the page, then switch to the matrix. The same arrow is still missing.
+
+Built with [LispM UI](https://github.com/LispMachineLab/lispm-ui), the reader runs in GNU Emacs 30.1 or later. LispM Desktop is optional.
 
 [Download a release](#direct-download) · [Install with LispM App Store](#lispm-app-store) · [Keyboard shortcuts](#keyboard-shortcuts)
 
@@ -26,7 +28,7 @@ On Unix, set `EMACS` to an alternate Emacs executable if needed. A graphical bui
 
 ### LispM App Store
 
-Open **App Store** in LispM Desktop and press `g` to refresh the [catalog](https://github.com/LispMachineLab/lispm-store/blob/main/catalog.eld). Once the catalog includes **Tractatus**, search for it, choose **Get**, then open it from **Applications**. The Store installs the reader and LispM UI from pinned Git revisions into your Emacs environment.
+Open **App Store** in LispM Desktop and press `g` to refresh the [catalog](https://github.com/LispMachineLab/lispm-store/blob/main/catalog.eld). Search for **Tractatus**, choose **Get**, then open it from **Applications**. The Store installs the reader and LispM UI from pinned Git revisions into your Emacs environment.
 
 ## Compare two branches
 

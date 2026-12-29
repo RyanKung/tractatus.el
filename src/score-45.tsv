@@ -1,0 +1,280 @@
+# Thought, its sign, and the field of other signs in which we encounter it.
+4	picture	sign words projection path
+4.001	recursion	all inputs outputs
+4.002	picture	words context veil
+4.003	picture	words marks boundary
+4.0031	picture	sign words shape
+# A written sign, a relation, a structural correspondence, a rule of projection.
+4.01	picture	sign path projection
+4.011	picture	sign words path
+4.012	picture	edge sign ends pair names
+4.013	picture	sign marks pair shape
+4.014	picture	path sign shape projection
+4.0141	picture	sign projection pair path
+4.015	picture	sign projection shape
+4.016	picture	marks sign path
+# Reading sense need not settle whether the proposition is true.
+4.02	picture	sign words
+4.021	picture	sign projection path words
+4.022	picture	sign path projection compare
+4.023	picture	path shape context compare
+4.024	picture	sign marks projection path
+4.025	picture	marks pair names
+4.026	picture	words names pair object
+4.027	picture	words sign context
+4.03	picture	words path sign projection context
+4.031	picture	sign shape path
+4.0311	picture	names marks sign pair path
+4.0312	picture	names pair object
+4.032	picture	marks sign shape
+# Matching the articulations of sign and situation.
+4.04	picture	marks sign shape path projection count
+4.041	picture	sign shape path bare
+4.0411	picture	marks names context shape
+4.0412	picture	shape path projection space
+# Keep one real referent while the assertion and the comparison change.
+4.05	picture	path sign compare
+4.06	picture	path sign compare projection
+4.061	logic	p negate compare
+4.062	picture	sign words projection compare
+4.0621	logic	p negate equal
+4.063	world	facts gaps edge
+4.064	picture	sign words path
+4.0641	logic	p negate space
+4.1	picture	path sign facts gaps compare
+4.11	world	facts all
+# From the natural sciences to the limit of saying.
+4.111	limit	facts boundary
+4.112	picture	sign projection shape
+4.1121	picture	words marks sign
+4.1122	world	facts context
+4.113	limit	facts boundary context
+4.114	limit	boundary space
+4.115	limit	boundary outside
+4.116	picture	sign projection words
+# Follow the form which shows itself without adding a sign for form.
+4.12	picture	path sign shape boundary
+4.121	picture	path sign shape projection
+4.1211	picture	path second object names pair
+4.1212	picture	sign shape bare
+4.1213	picture	sign shape marks words
+4.122	picture	sign shape path projection context
+4.1221	local	path shape
+4.123	local	object near shape
+4.124	picture	path shape sign
+4.1241	picture	sign shape path compare
+4.125	picture	path second sign projection
+4.1251	picture	path second shape context
+4.1252	local	edge second path iterate
+# Variable places, fixed form, and the open succession of terms.
+4.126	picture	sign marks names shape
+4.127	picture	marks names object near
+4.1271	picture	marks shape context
+4.1272	picture	names pair object
+4.12721	local	object near shape
+4.1273	local	path second iterate shape
+4.1274	picture	marks shape bare
+4.128	world	space layers
+# Isolate an elementary assertion, then follow its names to the objects.
+4.2	picture	sign path compare conditions
+4.21	picture	sign edge projection
+4.211	logic	p q inputs
+4.22	picture	names marks sign
+4.221	picture	marks sign edge ends
+4.2211	world	layers context object
+4.23	picture	names sign context
+4.24	picture	names words edge ends
+4.241	picture	names pair equal
+4.242	picture	marks names equal bare
+4.243	picture	names object pair projection
+4.25	picture	edge sign compare
+4.26	world	facts gaps all
+# A configuration of the world, corresponding truth values, a selection of rows.
+4.27	world	space facts gaps count
+4.28	logic	p q count
+4.3	logic	p q inputs conditions
+4.31	logic	p q conditions marks
+4.4	logic	p q conditions compare
+4.41	logic	p q conditions outputs
+4.411	logic	p q inputs context
+4.42	logic	p q conditions count
+4.43	logic	p q conditions outputs marks
+4.431	logic	p q conditions sign
+4.44	language	inputs conditions sign marks
+4.441	picture	marks sign bare
+4.442	language	conditions marks outputs
+4.45	logic	p q conditions count iterate
+# The two extremes, what each permits, then the return to construction.
+4.46	logic	p taut contradiction
+4.461	logic	p taut contradiction conditions
+4.4611	logic	taut contradiction sign
+4.462	logic	taut contradiction compare
+4.463	logic	taut contradiction space
+4.464	logic	p taut contradiction chance
+4.465	logic	p taut conjunction equal
+4.466	logic	taut contradiction shape
+4.4661	logic	taut contradiction marks bare
+4.5	picture	sign words path projection shape
+4.51	language	inputs p q conditions
+4.52	language	inputs outputs all
+4.53	logic	inputs shape conditions
+# Arguments, truth grounds, inclusion and consequence.
+5	logic	p q inputs outputs
+5.01	logic	p q inputs
+5.02	logic	p inputs negate
+5.1	logic	p q conditions iterate
+5.101	logic	p q conditions outputs count
+5.11	logic	p q entail conditions
+5.12	logic	p q entail inputs
+5.121	logic	p q entail compare
+5.122	logic	p q entail sign
+5.123	logic	p q entail facts
+5.124	logic	p q entail outputs
+5.1241	logic	p q conjunction entail
+5.13	logic	p q shape entail
+5.131	logic	p q shape context
+5.1311	logic	p q disjunction negate entail
+5.132	logic	p q entail inputs outputs
+5.133	logic	p q entail bare
+# Two independent facts are not linked by an implication.
+5.134	logic	p q inputs conditions
+5.135	local	edge second
+5.136	local	edge second context
+5.1361	world	facts gaps space
+5.1362	logic	p q conditions chance
+5.1363	picture	sign compare path
+5.14	logic	p q entail count
+5.141	logic	p q entail equal
+5.142	logic	p taut entail
+5.143	logic	taut contradiction boundary
+# Conditional counts use the truth grounds of the given proposition as base.
+5.15	logic	p q chance conditions
+5.151	logic	p q chance count
+5.1511	logic	p q chance bare
+5.152	logic	p q chance entail
+5.153	local	edge
+5.154	logic	p chance conditions
+5.155	logic	p q chance context
+5.156	logic	p q chance shape
+# An operation runs from bases to a result that can itself become a base.
+5.2	picture	path second shape
+5.21	logic	inputs outputs shape
+5.22	logic	p q inputs outputs shape
+5.23	logic	p negate outputs
+5.231	logic	p negate shape
+5.232	logic	p iterate shape
+5.233	logic	p inputs iterate outputs
+5.234	logic	p q inputs conditions outputs
+5.2341	logic	p q negate disjunction conjunction
+5.24	logic	inputs iterate shape outputs
+5.241	logic	inputs outputs compare
+5.242	logic	p q iterate outputs
+5.25	logic	p iterate inputs outputs
+5.251	logic	p iterate outputs
+5.252	logic	p iterate shape
+5.2521	logic	p iterate count
+5.2522	logic	p iterate inputs shape
+5.2523	logic	p iterate context
+5.253	logic	p iterate equal
+5.254	logic	p negate iterate equal
+5.3	language	inputs iterate outputs
+5.31	logic	p q conditions context
+5.32	logic	p q iterate conditions
+# Different notations may reach one and the same truth function.
+5.4	picture	marks sign bare
+5.41	logic	p q outputs equal
+5.42	logic	p q disjunction entail marks
+5.43	logic	p negate iterate
+5.44	logic	p negate equal
+5.441	logic	negate all equal
+5.442	logic	p outputs all
+5.45	picture	marks sign context
+5.451	logic	p q negate disjunction context
+5.452	picture	marks words sign
+5.453	logic	inputs count shape
+5.454	logic	all shape
+5.4541	logic	inputs bare
+5.46	logic	p q disjunction negate outputs
+5.461	picture	marks sign shape
+5.4611	picture	marks bare
+5.47	logic	p inputs outputs all
+5.471	picture	sign shape
+5.4711	picture	sign shape path context
+5.472	picture	sign marks shape
+5.473	picture	sign marks projection
+5.4731	logic	conditions shape
+5.4732	picture	words sign projection
+5.47321	picture	marks equal bare
+5.4733	picture	names marks object projection
+5.474	logic	inputs iterate count
+5.475	picture	sign path shape count
+5.476	logic	inputs iterate shape
+# Joint denial, then a change from one or two arguments to the full range.
+5.5	language	inputs nor iterate
+5.501	logic	inputs all iterate
+5.502	language	inputs nor outputs
+5.503	logic	inputs nor shape
+5.51	language	p q inputs negate nor
+5.511	picture	sign path projection context all
+5.512	logic	p negate compare
+5.513	logic	p q conjunction disjunction
+5.514	logic	p negate conditions
+5.515	logic	p q inputs disjunction
+5.5151	logic	p negate inputs outputs
+5.52	logic	inputs all nor
+5.521	logic	all conjunction disjunction
+5.522	picture	shape marks context
+5.523	logic	inputs sign all
+5.524	world	object facts all
+5.525	logic	taut contradiction conditions space
+5.526	world	all object bare
+5.5261	picture	sign marks projection shape
+5.5262	world	facts gaps shape
+# A name is used again at an argument place. Identity adds no edge.
+5.53	picture	names pair object
+5.5301	local	object near
+5.5302	local	ends near shape
+5.5303	local	object bare
+5.531	picture	names marks ends
+5.532	picture	names marks pair shape
+5.5321	picture	names object near count
+5.533	picture	names marks bare
+5.534	picture	marks bare
+5.535	world	all context
+5.5351	logic	p entail shape
+5.5352	local	object context bare
+# The two facts in a judgment correspond through their respective objects.
+5.54	logic	p inputs outputs context
+5.541	picture	sign words object
+5.542	picture	sign path pair projection
+5.5421	picture	sign marks shape
+5.5422	picture	sign projection compare
+5.5423	local	path second shape
+# What the elementary form leaves open, then the limits of the world.
+5.55	picture	names shape sign
+5.551	logic	conditions bare
+5.552	world	all bare
+5.5521	world	all space
+5.553	local	ends near count
+5.554	local	shape
+5.5541	local	near shape count
+5.5542	picture	sign shape projection object
+5.555	picture	sign shape context
+5.556	logic	inputs all
+5.5561	world	all facts boundary
+5.5562	picture	sign words edge
+5.5563	picture	words sign context shape
+5.557	picture	path sign projection compare
+5.5571	picture	marks shape bare
+5.6	limit	boundary words
+5.61	limit	boundary all space
+5.62	limit	boundary eye words
+5.621	limit	all bare
+5.63	limit	all eye
+5.631	limit	eye facts context
+5.632	limit	eye boundary
+5.633	limit	eye boundary outside
+5.6331	limit	eye bare
+5.634	limit	eye facts gaps
+5.64	limit	eye all bare
+5.641	limit	boundary eye bare

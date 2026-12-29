@@ -1,0 +1,357 @@
+key	zh	ja	en	de	es
+topic-world	世界	世界	World	Welt	Mundo
+topic-the-totality-of-facts	事实的总体	事実の総体	The totality of facts	Gesamtheit der Tatsachen	La totalidad de los hechos
+topic-all-the-facts	全部事实	すべての事実	All the facts	Alle Tatsachen	Todos los hechos
+topic-what-is-not-the-case	未发生的事	起こらないこと	What is not the case	Was nicht der Fall ist	Lo que no es el caso
+topic-logical-space	逻辑空间	論理空間	Logical space	Logischer Raum	Espacio lógico
+topic-facts	诸事实	諸事実	Facts	Tatsachen	Hechos
+topic-independence	独立性	独立性	Independence	Unabhängigkeit	Independencia
+topic-fact	事实	事実	Fact	Tatsache	Hecho
+topic-combination-of-objects	对象的结合	対象の結合	Combination of objects	Verbindung von Gegenständen	Combinación de objetos
+topic-objects-and-possibility	对象与可能性	対象と可能性	Objects and possibility	Gegenstände und Möglichkeit	Objetos y posibilidad
+topic-space-of-possible-states-of-affairs	可能事态的空间	可能な事態の空間	Space of possible states of affairs	Raum möglicher Sachverhalte	Espacio de estados de cosas posibles
+topic-the-form-of-an-object	对象的形式	対象の形式	The form of an object	Form des Gegenstandes	Forma del objeto
+topic-simple-objects	简单对象	単純な対象	Simple objects	Einfache Gegenstände	Objetos simples
+topic-complexes	复合物	複合体	Complexes	Komplexe	Complejos
+topic-the-substance-of-the-world	世界的实体	世界の実体	The substance of the world	Substanz der Welt	Sustancia del mundo
+topic-unchanging-form	不变的形式	不変の形式	Unchanging form	Unveränderliche Form	Forma invariable
+topic-objects-and-properties	对象与性质	対象と性質	Objects and properties	Gegenstände und Eigenschaften	Objetos y propiedades
+topic-what-is-fixed	固定者	固定したもの	What is fixed	Das Feste	Lo fijo
+topic-configuration	配置	配置	Configuration	Konfiguration	Configuración
+topic-link	联结	結合	Link	Verbindung	Enlace
+topic-structure-and-form	结构与形式	構造と形式	Structure and form	Struktur und Form	Estructura y forma
+topic-states-of-affairs-that-obtain	成立的事态	成立している事態	States of affairs that obtain	Bestehende Sachverhalte	Estados de cosas que se dan
+topic-states-of-affairs-that-do-not-obtain	未成立的事态	成立していない事態	States of affairs that do not obtain	Nichtbestehende Sachverhalte	Estados de cosas que no se dan
+topic-reality	实在	現実	Reality	Wirklichkeit	Realidad
+topic-independence-of-states-of-affairs	事态的独立性	事態の独立性	Independence of states of affairs	Unabhängigkeit der Sachverhalte	Independencia de los estados de cosas
+topic-the-whole-of-reality	实在的全体	現実の全体	The whole of reality	Die gesamte Wirklichkeit	La realidad entera
+topic-pictures-of-facts	事实的图像	事実の像	Pictures of facts	Bilder der Tatsachen	Figuras de los hechos
+topic-elements-of-a-picture	图像的要素	像の要素	Elements of a picture	Elemente des Bildes	Elementos de la figura
+topic-structure-of-a-picture	图像的结构	像の構造	Structure of a picture	Struktur des Bildes	Estructura de la figura
+topic-picture	图像	像	Picture	Bild	Figura
+topic-pictorial-relation	摹写关系	写像関係	Pictorial relation	Abbildende Beziehung	Relación figurativa
+topic-shared-form	共有的形式	共通の形式	Shared form	Gemeinsame Form	Forma común
+topic-logical-form	逻辑形式	論理形式	Logical form	Logische Form	Forma lógica
+topic-pictures-and-possibility	图像与可能性	像と可能性	Pictures and possibility	Bild und Möglichkeit	Figura y posibilidad
+topic-truth-and-falsity-of-a-picture	图像的真假	像の真偽	Truth and falsity of a picture	Wahrheit und Falschheit des Bildes	Verdad y falsedad de la figura
+topic-sense-and-reality	意义与实在	意味と現実	Sense and reality	Sinn und Wirklichkeit	Sentido y realidad
+topic-thought	思想	思想	Thought	Gedanke	Pensamiento
+topic-the-thinkable-and-the-possible	可思与可能	思考可能なものと可能なもの	The thinkable and the possible	Denkbares und Mögliches	Lo pensable y lo posible
+topic-a-priori-truth	先天的真	アプリオリな真理	A priori truth	Wahrheit a priori	Verdad a priori
+topic-projection	投影	投影	Projection	Projektion	Proyección
+topic-propositional-sign	命题记号	命題記号	Propositional sign	Satzzeichen	Signo proposicional
+topic-point-and-arrow	点与箭	点と矢	Point and arrow	Punkt und Pfeil	Punto y flecha
+topic-simple-signs	简单记号	単純記号	Simple signs	Einfache Zeichen	Signos simples
+topic-names-and-objects	名称和对象	名と対象	Names and objects	Namen und Gegenstände	Nombres y objetos
+topic-determinacy-of-sense	意义的确定性	意味の確定性	Determinacy of sense	Bestimmtheit des Sinnes	Determinación del sentido
+topic-analysis-of-a-proposition	命题的分析	命題の分析	Analysis of a proposition	Analyse des Satzes	Análisis de la proposición
+topic-primitive-signs	原始记号	原始記号	Primitive signs	Urzeichen	Signos primitivos
+topic-context-of-a-proposition	命题的语境	命題の文脈	Context of a proposition	Satzzusammenhang	Contexto de la proposición
+topic-expressions-and-variables	表达式与变项	表現と変項	Expressions and variables	Ausdrücke und Variable	Expresiones y variables
+topic-sign-and-symbol	记号与符号	記号とシンボル	Sign and symbol	Zeichen und Symbol	Signo y símbolo
+topic-logical-syntax	逻辑句法	論理的構文法	Logical syntax	Logische Syntax	Sintaxis lógica
+topic-change-of-notation	记法的变换	表記の変更	Change of notation	Wechsel der Notation	Cambio de notación
+topic-logical-place	逻辑位置	論理的な場所	Logical place	Logischer Ort	Lugar lógico
+topic-expression-of-thought	思想的表达	思想の表現	Expression of thought	Ausdruck des Gedankens	Expresión del pensamiento
+topic-proposition	命题	命題	Proposition	Satz	Proposición
+topic-language	语言	言語	Language	Sprache	Lenguaje
+topic-proposition-and-picture	命题与图像	命題と像	Proposition and picture	Satz und Bild	Proposición y figura
+topic-showing-sense	意义的显示	意味を示すこと	Showing sense	Zeigen des Sinnes	Mostrar el sentido
+topic-combination-of-signs	记号的组合	記号の組み合わせ	Combination of signs	Zeichenverbindung	Combinación de signos
+topic-logical-multiplicity	逻辑的多样性	論理的多様性	Logical multiplicity	Logische Mannigfaltigkeit	Multiplicidad lógica
+topic-comparison-with-reality	与实在比较	現実との比較	Comparison with reality	Vergleich mit der Wirklichkeit	Comparación con la realidad
+topic-representing-states-of-affairs	事态的表述	事態の記述	Representing states of affairs	Darstellung von Sachverhalten	Representación de estados de cosas
+topic-natural-science	自然科学	自然科学	Natural science	Naturwissenschaft	Ciencia natural
+topic-clarifying-thoughts	澄清思想	思想を明らかにする	Clarifying thoughts	Klärung der Gedanken	Aclaración del pensamiento
+topic-saying-and-showing	说与显示	語ることと示すこと	Saying and showing	Sagen und Zeigen	Decir y mostrar
+topic-internal-relations	内在关系	内的関係	Internal relations	Interne Relationen	Relaciones internas
+topic-formal-concepts	形式概念	形式概念	Formal concepts	Formale Begriffe	Conceptos formales
+topic-sense-of-a-proposition	命题的意义	命題の意味	Sense of a proposition	Sinn des Satzes	Sentido de la proposición
+topic-elementary-proposition	基本命题	要素命題	Elementary proposition	Elementarsatz	Proposición elemental
+topic-combination-of-names	名称的联结	名の結合	Combination of names	Verknüpfung von Namen	Enlace de nombres
+topic-functions-of-names	名称的函数	名の関数	Functions of names	Funktionen von Namen	Funciones de nombres
+topic-true-and-false	真与假	真と偽	True and false	Wahr und falsch	Verdadero y falso
+topic-description-of-the-world	世界的描述	世界の記述	Description of the world	Beschreibung der Welt	Descripción del mundo
+topic-possibilities-of-truth-and-falsity	真假可能	真偽の可能性	Possibilities of truth and falsity	Möglichkeiten von Wahrheit und Falschheit	Posibilidades de verdad y falsedad
+topic-truth-possibilities	真值可能性	真理可能性	Truth possibilities	Wahrheitsmöglichkeiten	Posibilidades de verdad
+topic-truth-conditions	真值条件	真理条件	Truth conditions	Wahrheitsbedingungen	Condiciones de verdad
+topic-tautology-and-contradiction	重言式与矛盾式	トートロジーと矛盾	Tautology and contradiction	Tautologie und Kontradiktion	Tautología y contradicción
+topic-general-form-of-a-proposition	命题的一般形式	命題の一般形式	General form of a proposition	Allgemeine Satzform	Forma general de la proposición
+topic-truth-functions	真值函数	真理関数	Truth functions	Wahrheitsfunktionen	Funciones de verdad
+topic-truth-grounds	真值根据	真理根拠	Truth grounds	Wahrheitsgründe	Fundamentos de verdad
+topic-logical-consequence	逻辑后承	論理的帰結	Logical consequence	Logische Folge	Consecuencia lógica
+topic-inference	推论	推論	Inference	Schluss	Inferencia
+topic-limits-of-inference	推论的界限	推論の限界	Limits of inference	Grenzen des Schließens	Límites de la inferencia
+topic-strength-of-propositions	命题的强弱	命題の強弱	Strength of propositions	Stärke der Sätze	Fuerza de las proposiciones
+topic-probability	概率	確率	Probability	Wahrscheinlichkeit	Probabilidad
+topic-relations-between-structures	结构间的关系	構造間の関係	Relations between structures	Beziehungen zwischen Strukturen	Relaciones entre estructuras
+topic-successive-application	逐次应用	逐次適用	Successive application	Sukzessive Anwendung	Aplicación sucesiva
+topic-truth-operations	真值运算	真理操作	Truth operations	Wahrheitsoperationen	Operaciones de verdad
+topic-logical-constants	逻辑常项	論理定項	Logical constants	Logische Konstanten	Constantes lógicas
+topic-logical-notation	逻辑记法	論理記法	Logical notation	Logische Notation	Notación lógica
+topic-essence-of-the-proposition	命题的本质	命題の本質	Essence of the proposition	Wesen des Satzes	Esencia de la proposición
+topic-joint-negation	联合否定	一括否定	Joint negation	Simultane Verneinung	Negación conjunta
+topic-net-and-mirror	网与镜子	網と鏡	Net and mirror	Netz und Spiegel	Red y espejo
+topic-logic-and-negation	逻辑与否定	論理と否定	Logic and negation	Logik und Verneinung	Lógica y negación
+topic-generality	一般性	一般性	Generality	Allgemeinheit	Generalidad
+topic-identity	同一性	同一性	Identity	Identität	Identidad
+topic-judgment-and-representation	判断与表象	判断と表象	Judgment and representation	Urteil und Vorstellung	Juicio y representación
+topic-form-of-elementary-propositions	基本命题的形式	要素命題の形式	Form of elementary propositions	Form des Elementarsatzes	Forma de la proposición elemental
+topic-limits-of-the-world	世界的界限	世界の限界	Limits of the world	Grenzen der Welt	Límites del mundo
+topic-subject-and-visual-field	主体与视野	主体と視野	Subject and visual field	Subjekt und Gesichtsfeld	Sujeto y campo visual
+topic-general-form	一般形式	一般形式	General form	Allgemeine Form	Forma general
+topic-operations-and-numbers	运算与数	操作と数	Operations and numbers	Operation und Zahl	Operaciones y números
+topic-propositions-of-logic	逻辑的命题	論理の命題	Propositions of logic	Sätze der Logik	Proposiciones de la lógica
+topic-formal-properties	形式性质	形式的性質	Formal properties	Formale Eigenschaften	Propiedades formales
+topic-mirror-image-of-the-world	世界的镜像	世界の鏡像	Mirror image of the world	Spiegelbild der Welt	Reflejo del mundo
+topic-mathematics-and-equations	数学与等式	数学と等式	Mathematics and equations	Mathematik und Gleichungen	Matemáticas y ecuaciones
+topic-regularity	规律性	規則性	Regularity	Gesetzmäßigkeit	Regularidad
+topic-grids-for-describing-the-world	描述世界的网格	世界を記述する網目	Grids for describing the world	Netze zur Weltbeschreibung	Mallas para describir el mundo
+topic-laws-of-nature-and-induction	自然律与归纳	自然法則と帰納	Laws of nature and induction	Naturgesetze und Induktion	Leyes naturales e inducción
+topic-necessity-and-contingency	必然与偶然	必然と偶然	Necessity and contingency	Notwendigkeit und Zufall	Necesidad y contingencia
+topic-value	价值	価値	Value	Wert	Valor
+topic-the-world-as-a-whole	世界作为整体	全体としての世界	The world as a whole	Die Welt als Ganzes	El mundo como un todo
+topic-the-disappearance-of-the-question	问题的消失	問いの消滅	The disappearance of the question	Verschwinden der Frage	La desaparición de la pregunta
+topic-method-of-philosophy	哲学的方法	哲学の方法	Method of philosophy	Methode der Philosophie	Método de la filosofía
+topic-throwing-away-the-ladder	撤去梯子	梯子を投げ捨てる	Throwing away the ladder	Die Leiter wegwerfen	Tirar la escalera
+topic-silence	沉默	沈黙	Silence	Schweigen	Silencio
+object	对象	対象	Object	Gegenstand	Objeto
+local-structure	局部结构	局所構造	Local structure	Lokale Struktur	Estructura local
+whole	整体	全体	Whole	Ganzes	Conjunto
+limit	界限	限界	Limit	Grenze	Límite
+state-of-affairs	事态	事態	State of affairs	Sachverhalt	Estado de cosas
+read	读	読む	Read	Lesen	Leer
+invalid-shape	这条线接不成所需的形状。点一条加深的实线。	この線では形が合いません。濃い実線を選んでください。	This link cannot form the shape. Choose a darker solid line.	Diese Linie passt nicht zur Form. Wähle eine dunklere durchgezogene Linie.	El enlace no encaja. Elige una línea continua más oscura.
+no-correspondence	两处没有对应	対応なし	No correspondence	Keine Zuordnung	Sin correspondencia
+picture-broken	图像已拆开	像が崩れている	Picture broken	Bild zerlegt	Figura deshecha
+true	真	真	True	Wahr	Verdadero
+false	假	偽	False	Falsch	Falso
+link-b	联结乙	結合 B	Link B	Verbindung B	Enlace B
+link-a	联结甲	結合 A	Link A	Verbindung A	Enlace A
+original-subject	原先所画	元の描写対象	Original subject	Ursprüngliches Motiv	Referente inicial
+fact-pictured	所画的事实	描かれた事実	Fact pictured	Abgebildete Tatsache	Hecho figurado
+situation-pictured	所画的情形	描かれた状況	Situation pictured	Abgebildete Sachlage	Situación figurada
+correspondence	对应	対応	Correspondence	Zuordnung	Correspondencia
+read-proposition	读这一句	この命題を読む	Read proposition	Satz lesen	Leer la proposición
+form-propositions	由这两句能构成哪些命题？	この二つからどんな命題が作れるか？	Which propositions can these two form?	Welche Sätze lassen sich aus diesen beiden bilden?	¿Qué proposiciones se forman con estas dos?
+previous-picture-object	前一幅图的对象	前の像の対象	Object in the previous picture	Gegenstand im vorigen Bild	Objeto de la figura anterior
+present	成立	成立	Present	Besteht	Se da
+absent	未成立	不成立	Absent	Fehlt	No se da
+depict	描画	写す	Depict	Abbilden	Figurar
+name	名称	名	Name	Name	Nombre
+kappa-conjunction	κ　两句的合取　4.001	κ　二命題の連言　4.001	κ · Conjunction · 4.001	κ · Konjunktion · 4.001	κ · Conjunción · 4.001
+pictorial-relation	摹写关系 2.1514	写像関係 2.1514	Pictorial relation 2.1514	Abbildende Beziehung 2.1514	Relación figurativa 2.1514
+read-sign	读这处命题记号　3.14	この命題記号を読む　3.14	Read this sign · 3.14	Dieses Satzzeichen lesen · 3.14	Leer este signo · 3.14
+zoom-in	放大	拡大	Zoom in	Vergrößern	Ampliar
+overview	全景	全景	Overview	Übersicht	Vista general
+restore-labels	恢复标记	目印を戻す	Restore labels	Markierungen zeigen	Mostrar marcas
+hint-truth-conditions	点两句之间的符号，展开它们能构成的全部真值条件。	二命題の間の記号を押すと、可能な真理条件がすべて開きます。	Select the symbol between the propositions to see all their possible truth conditions.	Wähle das Zeichen zwischen den Sätzen für alle möglichen Wahrheitsbedingungen.	Pulsa el símbolo entre ambas proposiciones para ver todas las condiciones de verdad posibles.
+hint-trace-sign	点记号，沿对应关系看它描画什么。	記号を押すと、対応をたどって何を写すか確認できます。	Select a sign to trace what it depicts.	Wähle ein Zeichen und verfolge, was es abbildet.	Pulsa un signo para seguir la correspondencia hasta lo que representa.
+show-layers	合看四层	四層を重ねる	Show all four layers	Alle vier Ebenen	Ver las cuatro capas
+reset-level	还原本层	この層を戻す	Reset level	Ebene zurücksetzen	Restablecer nivel
+language-reference	语言　4.001	言語　4.001	Language 4.001	Sprache 4.001	Lenguaje 4.001
+relation-reference	摹写关系　2.1514	写像関係　2.1514	Pictorial relation 2.1514	Abbildung 2.1514	Relación figurativa 2.1514
+sign-reference	命题记号　3.14	命題記号　3.14	Sign 3.14	Satzzeichen 3.14	Signo 3.14
+cancel-selection	取消选取	選択をやめる	Cancel selection	Auswahl aufheben	Cancelar selección
+choose-picture	另选图像	別の像を選ぶ	Choose a picture	Anderes Bild	Elegir otra figura
+depict-picture	描画这幅图	この像を写す	Depict this picture	Dieses Bild abbilden	Figurar esta figura
+go-to-previous-picture	回看上一幅	前の像に戻る	Previous picture	Voriges Bild	Figura anterior
+dismantle	拆开	分解	Dismantle	Zerlegen	Deshacer
+cut	断开	切る	Cut	Trennen	Cortar
+rejoin	接回	つなぐ	Rejoin	Verbinden	Unir
+previous-picture	上一幅	前の像	Previous picture	Voriges Bild	Figura anterior
+match-names-objects	名称与对象	名と対象	Names and objects	Namen und Gegenstände	Nombres y objetos
+match-elements	逐项对应	一つずつ対応を見る	Match by element	Einzelne Zuordnungen	Correspondencia por elemento
+world-links	世界中成立的联结	世界で成立する結合	Links present in the world	Bestehende Verbindungen	Enlaces que se dan en el mundo
+swap-roles	互换角色	役割を入れ替える	Swap roles	Rollen tauschen	Intercambiar papeles
+remove-mapping	撤去对应	対応を外す	Remove mapping	Zuordnung lösen	Quitar correspondencia
+restore-mapping	恢复对应	対応を戻す	Restore mapping	Wieder zuordnen	Restaurar correspondencia
+read-or	改读作“或”	「または」と読む	Read as OR	Als ODER lesen	Leer como O
+read-and	改读作“且”	「かつ」と読む	Read as AND	Als UND lesen	Leer como Y
+affirm	肯定	肯定	Affirm	Bejahen	Afirmar
+negate	否定	否定	Negate	Verneinen	Negar
+change-notation	换一种写法	表記を変える	Change notation	Schreibweise ändern	Cambiar notación
+toggle-p	改变 p	p を変える	Toggle p	p ändern	Cambiar p
+toggle-q	改变 q	q を変える	Toggle q	q ändern	Cambiar q
+tautology	重言式	トートロジー	Tautology	Tautologie	Tautología
+contradiction	矛盾式	矛盾	Contradiction	Kontradiktion	Contradicción
+negate-again	再否定一次	もう一度否定	Negate again	Erneut verneinen	Volver a negar
+view-picture	查看图像	像を見る	View picture	Bild zeigen	Ver figura
+hide-labels	撤去标记	目印を消す	Hide labels	Markierungen ausblenden	Ocultar marcas
+square-grid	方格网	方眼	Square grid	Quadratnetz	Malla cuadrada
+triangular-grid	三角网	三角網	Triangular grid	Dreiecksnetz	Malla triangular
+visual-field	视野	視野	Visual field	Gesichtsfeld	Campo visual
+cross-references	相互参照	関連箇所	Cross-references	Querverweise	Referencias cruzadas
+numbering	编号层级	番号の階層	Numbering	Gliederung	Jerarquía
+same-topic	同一主题	同じ主題	Same topic	Gleiches Thema	Mismo tema
+read-by-location	按位置选读	図から選ぶ	Read by location	Nach Ort lesen	Leer por lugar
+expression	表达	表現	Expression	Ausdruck	Expresión
+two-depictions	两次摹写	二つの写像	Two depictions	Zwei Abbildungen	Dos figuraciones
+all-propositions	命题的总体	命題の総体	All propositions	Gesamtheit der Sätze	Todas las proposiciones
+read-together	合读	併せて読む	Read together	Zusammen lesen	Lectura conjunta
+proposition-a	命题 A	命題 A	Proposition A	Satz A	Proposición A
+proposition-b	命题 B	命題 B	Proposition B	Satz B	Proposición B
+hint-depict-segment	点一条加深的实线，用它所在的路径描画朱色的一段。	濃い実線を選び、その経路で朱色の部分を写します。	Choose a darker solid line. Its path will depict the red segment.	Wähle eine dunklere durchgezogene Linie. Ihr Pfad bildet den roten Abschnitt ab.	Elige una línea continua oscura. Su recorrido representará el tramo rojo.
+previous-proposition	上一条	前の命題	Previous proposition	Voriger Satz	Proposición anterior
+next-proposition	下一条	次の命題	Next proposition	Nächster Satz	Proposición siguiente
+supplied-translation	所给译文	提供された訳文	Supplied translation	Vorgelegte Übersetzung	Traducción facilitada
+abridged-translation	中文节译	日本語抄訳	Abridged English	Deutscher Originaltext	Versión abreviada
+all	全部	すべて	All	Alle	Todas
+no-matches	未找到对应命题	該当する命題がありません	No matching propositions	Keine passenden Sätze	No se encontraron proposiciones
+previous	上一页	前のページ	Previous	Zurück	Anterior
+next	下一页	次のページ	Next	Weiter	Siguiente
+close	收起	閉じる	Close	Schließen	Cerrar
+links-count	{0} 种联结	結合 {0} 件	Links {0}	Verbindungen {0}	Enlaces {0}
+level-summary	本层　{0} 项成立，{1} 项未成立	この層　成立 {0} 件、不成立 {1} 件	This level · {0} present, {1} absent	Diese Ebene · {0} bestehend, {1} fehlend	Este nivel · {0} presentes, {1} ausentes
+level-number	第 {0} 层	第 {0} 層	Level {0}	Ebene {0}	Nivel {0}
+read-from	从{0}读起	{0}から読む	Read from here · {0}	Weiterlesen · {0}	Leer desde aquí · {0}
+propositions-count	{0} 条命题	命題 {0} 件	Propositions · {0}	Sätze · {0}	Proposiciones · {0}
+subpropositions-count	{0} 条分论	下位命題 {0} 件	Subpropositions · {0}	Untersätze · {0}	Subproposiciones · {0}
+no-proposition	未成句	命題未成立	No proposition	Kein Satz	Sin proposición
+incomplete-sign	记号残缺	記号が不完全	Incomplete sign	Zeichen unvollständig	Signo incompleto
+no-projection	未作投影	投影なし	No projection	Ohne Projektion	Sin proyección
+projection-reference	投影　3.12	投影　3.12	Projection 3.12	Projektion 3.12	Proyección 3.12
+truth-legend	● 真　○ 假	● 真　○ 偽	● True　○ False	● Wahr　○ Falsch	● Verdadero　○ Falso
+readable-signs	上方可辨记号	上の図で読める記号	Readable signs	Lesbare Zeichen	Signos legibles
+links-present	成立的联结	成立する結合	Links present	Bestehende Verbindungen	Enlaces presentes
+hide-formulas	隐藏公式	式を隠す	Hide formulas	Formeln ausblenden	Ocultar fórmulas
+show-formulas	显示公式	式を表示	Show formulas	Formeln zeigen	Mostrar fórmulas
+hint-joint-negation	再点一个节点，作联合否定。	もう一つ点を選び、一括否定します。	Select another node for joint negation.	Wähle einen zweiten Punkt zur simultanen Verneinung.	Elige otro nodo para la negación conjunta.
+hint-inputs	点圆点往回追，点箭头断开或接回。	点で経路を逆にたどり、矢印で線を切ったりつないだりできます。	Select a dot to trace its inputs. Select an arrow to cut or rejoin it.	Ein Punkt zeigt seine Eingänge. Ein Klick auf den Pfeil trennt oder verbindet ihn.	Pulsa un punto para rastrear sus entradas y una flecha para cortarla o volver a unirla.
+world-reference	世界　1.1	世界　1.1	World 1.1	Welt 1.1	Mundo 1.1
+picture-reference	图像　2.141	像　2.141	Picture 2.141	Bild 2.141	Figura 2.141
+select	选择	選択	Select	Auswählen	Elegir
+other-combinations	其他组合	他の組み合わせ	Other combinations	Weitere Kombinationen	Otras combinaciones
+inputs	输入	入力	Inputs	Eingänge	Entradas
+leads-to	通向	出力先	Leads to	Führt zu	Conduce a
+described-links	所说的两项联结	二つの結合	The two links described	Die zwei beschriebenen Verbindungen	Los dos enlaces descritos
+show-state	看它描画的事态	事態を見る	Show state of affairs	Sachverhalt zeigen	Ver estado de cosas
+cancel	取消	キャンセル	Cancel	Abbrechen	Cancelar
+negate-with	与另一句联合否定	もう一つ選んで一括否定	Joint negation with…	Gemeinsam verneinen	Negar junto con…
+hint-combine	再选一句，或把一个节点拖到另一个节点上。	もう一つ命題を選ぶか、点を別の点に重ねてください。	Choose another proposition or drag one node onto another.	Wähle einen weiteren Satz oder ziehe einen Punkt auf einen anderen.	Elige otra proposición o arrastra un nodo sobre otro.
+outside-combinations	这句在上方 p、q 的组合之外。	この命題は上の p、q の組に含まれません。	This proposition is outside the combinations of p and q above.	Dieser Satz liegt außerhalb der gezeigten Kombinationen von p und q.	Esta proposición queda fuera de las combinaciones de p y q de arriba.
+sixteen-conditions	两句基本命题的 16 种真值条件	二つの要素命題の16通りの真理条件	16 truth conditions for two elementary propositions	16 Wahrheitsbedingungen für zwei Elementarsätze	16 condiciones de verdad para dos proposiciones elementales
+conjunction	合取	連言	Conjunction	Konjunktion	Conjunción
+compound-proposition	组合命题	複合命題	Compound proposition	Zusammengesetzter Satz	Proposición compuesta
+equivalent-formula	刚才的构造 {0} 与图中这一式等值。	先ほどの構成 {0} は図の式と同値です。	The previous construction {0} is equivalent to this formula.	Die vorige Konstruktion {0} ist dieser Formel äquivalent.	La construcción anterior {0} equivale a esta fórmula.
+elementary-at-level	本层的 {0} 个基本命题	この層の要素命題 {0} 個	Elementary propositions on this level · {0}	Elementarsätze dieser Ebene · {0}	Proposiciones elementales del nivel · {0}
+p-and-q	p、q 的组合	p と q の組	p and q	p und q	p y q
+left-a	左图 A	左図 A	Left A	Links A	Izquierda A
+right-b	右图 B	右図 B	Right B	Rechts B	Derecha B
+status-cut	已断开	切断済み	Cut	Getrennt	Cortado
+unmapped	未投影	投影なし	Unmapped	Inaktiv	Inactiva
+signs	上方记号	上部の記号	Signs	Zeichen	Signos
+proposition-links	构成命题的联结	命題を作る結合	Links forming propositions	Satzbildende Verbindungen	Enlaces que forman proposiciones
+depicts	·····› 描画	·····› 写す	·····› depicts	·····› bildet ab	·····› representa
+recursive-mapping	递归摹写	再帰的写像	Recursive mapping	Rekursive Abbildung	Correspondencia recursiva
+left-to-right	左右对应	左右の対応	Left to right	Links und rechts	Izquierda y derecha
+hint-edit-parent	点线修改，点父图路径同步回退	線で編集、親の経路で両側を戻す	Select a line to edit it, or a parent path to step back on both sides.	Linie zum Ändern wählen, übergeordneten Pfad für beide Seiten zurück.	Pulsa una línea para editarla o la ruta superior para retroceder en ambos lados.
+hint-overlaps	点数字放大重叠处，点线切换实虚	数字で重なりを拡大、線で実線と破線を切り替え	Select a number to separate overlaps. Select a line to toggle it.	Zahl zum Vergrößern überlagerter Linien wählen, Linie zum Umschalten.	Pulsa un número para separar líneas superpuestas o una línea para cambiarla.
+hint-edit-both	点线修改，点路径名同时放大两边	線で編集、経路名で両側を同時に拡大	Select a line to edit it or a path to zoom both sides.	Linie zum Ändern wählen, Pfad zum Vergrößern beider Seiten.	Pulsa una línea para editarla o una ruta para ampliar ambos lados.
+hint-edit-zoom	点线修改，点路径名放大	線で編集、経路名で拡大	Select a line to edit it or a path to zoom in.	Linie zum Ändern wählen, Pfad zum Vergrößern.	Pulsa una línea para editarla o una ruta para ampliar.
+hint-outer-mapping	点一条彩色箭头，查看最外层 A、B 怎样摹写它。	色のついた矢印を選ぶと、最外層の A と B との対応が見えます。	Select a colored arrow to see how the outermost A and B depict it.	Wähle einen farbigen Pfeil, um seine Abbildungen in A und B der äußersten Ebene zu sehen.	Pulsa una flecha de color para ver cómo la representan A y B del nivel exterior.
+zoom-a	放大 A	A を拡大	Zoom A	A vergrößern	Ampliar A
+zoom-b	放大 B	B を拡大	Zoom B	B vergrößern	Ampliar B
+selected-only	只看所选对应	選択した対応のみ	Selected only	Nur Auswahl	Solo selección
+all-matches	显示全部对应	すべての対応	All matches	Alle Zuordnungen	Todas las correspondencias
+binary-conditions	p、q 的真值条件	p、q の真理条件	Truth conditions of p and q	Wahrheitsbedingungen von p und q	Condiciones de verdad de p y q
+local-a-depicts	本层 A　摹写整网	この層の A は網全体を写す	Local A depicts the whole network	A hier bildet das ganze Netz ab	A local representa toda la red
+a-depicts	A　摹写整张命题网	A は命題網全体を写す	A depicts the whole network of propositions	A bildet das ganze Satznetz ab	A representa toda la red de proposiciones
+local-b-depicts	本层 B　摹写本层 A	この層の B はこの層の A を写す	Local B depicts local A	B hier bildet das hiesige A ab	B local representa a A local
+b-depicts	B　摹写 A 内的整张网	B は A の中の網全体を写す	B depicts the whole network in A	B bildet das ganze Netz in A ab	B representa toda la red de A
+unmap	撤去投影	投影を外す	Unmap	Lösen	Desactivar
+map	恢复投影	投影を戻す	Map	Zuordnen	Activar
+broken	残缺	不完全	Broken	Defekt	Incompleta
+missing	缺少命题	命題なし	Missing	Fehlt	Falta
+this-level	本层	この層	This level	Hier	Este nivel
+local-links	本层的联结	この層の結合	Local links	Lokale Linien	Enlaces locales
+root-links	全景的联结	全景の結合	Root links	Äußere Linien	Enlaces de la raíz
+link-matches	联结的对应	結合の対応	Link matches	Verbindungen	Enlaces
+object-matches	对象的对应	対象の対応	Object matches	Gegenstände	Objetos
+inspect-object	看对象	対象を見る	Object	Gegenstand	Objeto
+inspect-correspondence	逐项查看摹写	写像を一つずつ見る	Inspect correspondence	Zuordnung prüfen	Ver correspondencia
+link-count	24 条联结	24 の結合	24 links	24 Verbindungen	24 enlaces
+object-count	16 个对象	16 の対象	16 objects	16 Gegenstände	16 objetos
+kappa-inputs	汇入 κ 的两条线	κ に入る二本の線	Two inputs to κ	Zwei Eingänge von κ	Dos entradas de κ
+kappa-links	κ 处的两条线	κ の二本の線	Two links at κ	Zwei Linien bei κ	Dos enlaces en κ
+hint-whole-network	上方显示整张网的真假。图中两条线可以分别修改。	網全体の真偽は上部に表示されます。図の二本の線は別々に編集できます。	The top shows truth values for the whole network. Edit either line in the diagram.	Oben stehen die Wahrheitswerte des ganzen Netzes. Beide Linien lassen sich einzeln ändern.	Arriba se ven los valores de verdad de toda la red. Las dos líneas se editan por separado.
+hint-return-overview	点箭头回到全景。点 B 对应线两端的任一路径，同时放大两边。	矢印で全景に戻り、B の対応線のどちらかの経路名で両側を拡大します。	Select an arrow to return to the overview. Select a path at either end of B’s mapping to zoom both sides.	Ein Pfeil führt zur Übersicht. Ein Pfad an einem der beiden Enden der Zuordnung B vergrößert beide Seiten.	Pulsa una flecha para volver a la vista general. Pulsa la ruta de un extremo de la correspondencia B para ampliar ambos lados.
+compare-depictions	逐条比对两次摹写	二つの写像を一つずつ比較	Compare both depictions link by link	Beide Abbildungen Linie für Linie vergleichen	Comparar ambas figuras enlace por enlace
+remove-projection	撤去{0}的投影	{0}の投影を外す	Remove projection of {0}	Projektion entfernen · {0}	Quitar proyección de {0}
+restore-projection	恢复{0}的投影	{0}の投影を戻す	Restore projection of {0}	Projektion wiederherstellen · {0}	Restaurar proyección de {0}
+infinite-differences	无穷多处不同	無限に多くの差異	Infinitely many differences	Unendlich viele Unterschiede	Infinitas diferencias
+outermost	最外层	最外層	Outermost	Außen	Exterior
+up	↰ 上一层	↰ 一つ上へ	↰ Up	↰ Zurück	↰ Subir
+earlier-level	返回更早一层	さらに上の層へ	Earlier level	Frühere Ebene	Nivel anterior
+enter	进入	入る	Enter	Öffnen	Entrar en
+selected	· 选中	· 選択中	· Selected	· Auswahl	· Selección
+back-overview	回到全景	全景に戻る	Back to overview	Zur Übersicht	Volver a la vista general
+hint-scroll	在 A 或 B 上滚动放大	A か B の上でスクロールして拡大	Scroll over A or B to zoom in	Über A oder B scrollen zum Vergrößern	Desplázate sobre A o B para ampliar
+counterpart	对应处	対応先	Counterpart	Gegenstück	Correspondiente
+go-counterpart	到最外层 B 的对应处	最外層 B の対応先へ	Go to the counterpart under outermost B	Zum Gegenstück der äußersten Abbildung B	Ir al punto correspondiente de B exterior
+solid	实	実	Solid	Voll	Continua
+dashed	虚	破	Dashed	Gestrichelt	Discontinua
+solid-line	实线	実線	Solid line	Durchgezogene Linie	Línea continua
+dashed-line	虚线	破線	Dashed line	Gestrichelte Linie	Línea discontinua
+start	起点	起点	Start	Anfang	Inicio
+cut-chain	整串断开	列全体を切る	Cut chain	Kette trennen	Cortar cadena
+cut-outer-chain	沿最外层 A 整串断开	最外層 A に沿って列全体を切る	Cut the chain along outermost A	Kette entlang des äußeren A trennen	Cortar cadena según A exterior
+rejoin-chain	整串接回	列全体をつなぐ	Rejoin chain	Kette verbinden	Unir cadena
+rejoin-outer-chain	沿最外层 A 整串接回	最外層 A に沿って列全体をつなぐ	Rejoin the chain along outermost A	Kette entlang des äußeren A verbinden	Unir cadena según A exterior
+cut-everywhere	全网断开	全体で切る	Cut everywhere	Überall trennen	Cortar en toda la red
+rejoin-everywhere	全网接回	全体でつなぐ	Rejoin everywhere	Überall verbinden	Unir en toda la red
+chain-cut	整串已断开	列全体が切断済み	Chain cut	Kette getrennt	Cadena cortada
+partly-rejoined	部分已接回	一部を接続済み	Partly rejoined	Teilweise verbunden	Reconexión parcial
+cut-everywhere-status	全网已断开	全体で切断済み	Cut everywhere	Überall getrennt	Cortado en toda la red
+along-outer-a	沿最外层 A	最外層 A に沿って	Along outermost A	Entlang des äußeren A	Según A exterior
+all-branches	所有分支	すべての分岐	All branches	Alle Zweige	Todas las ramas
+differences	{0} 处不同	差異 {0} か所	Differences · {0}	Abweichungen · {0}	Diferencias · {0}
+return-level	回到第 {0} 层	第 {0} 層に戻る	Return to level {0}	Zurück zu Ebene {0}	Volver al nivel {0}
+follow	沿{0}的摹写到 {1}	{0}の写像で {1} へ	Follow {0} to {1}	Über {0} zu {1}	Seguir {0} hasta {1}
+inspect-position	查看 {0} 的 {1}（{2}）	{0} の {1}（{2}）を見る	Inspect {1} at {0} ({2})	{1} bei {0} ansehen ({2})	Ver {1} en {0} ({2})
+cut-occurrences	全网断开 {0} 的所有对应线	{0} の対応線をすべて切る	Cut every occurrence of {0}	Alle Entsprechungen von {0} trennen	Cortar todas las copias de {0}
+rejoin-occurrences	全网接回 {0} 的所有对应线	{0} の対応線をすべてつなぐ	Rejoin every occurrence of {0}	Alle Entsprechungen von {0} verbinden	Unir todas las copias de {0}
+rejoined-count	有 {0} 处单独接回	個別に接続 {0} か所	Individually rejoined · {0}	Einzeln verbunden · {0}	Reconexiones individuales · {0}
+cuts-count	已断开 {0} 处	切断 {0} か所	Cuts · {0}	Getrennt · {0}	Cortes · {0}
+zoom-positions	放大 {0}，分辨 {1} 处	{0} を拡大して {1} か所を区別	Zoom into {0} to distinguish {1} positions	{0} vergrößern, um {1} Stellen zu unterscheiden	Ampliar {0} para distinguir {1} posiciones
+zoom-together	同时放大 {0} 和 {1}	{0} と {1} を同時に拡大	Zoom into {0} and {1} together	{0} und {1} gemeinsam vergrößern	Ampliar {0} y {1} a la vez
+expand-together	同时展开 {0} 和 {1}	{0} と {1} を同時に開く	Expand {0} and {1} together	{0} und {1} gemeinsam öffnen	Expandir {0} y {1} a la vez
+return-together	同时回到 {0} 和 {1}	{0} と {1} に同時に戻る	Return to {0} and {1} together	Zurück zu {0} und {1}	Volver a {0} y {1} a la vez
+overview-together	在全景中查看 {0} 和 {1}	全景で {0} と {1} を見る	See {0} and {1} in the overview	{0} und {1} in der Übersicht zeigen	Ver {0} y {1} en la vista general
+book-title	逻辑哲学论	論理哲学論考	Tractatus Logico-Philosophicus	Logisch-philosophische Abhandlung	Tractatus lógico-filosófico
+back	← 返回	← 戻る	← Back	← Zurück	← Volver
+index	全书索引	総索引	Index	Register	Índice
+reading-language	阅读语言	表示言語	Reading language	Lesesprache	Idioma de lectura
+browser-default	跟随浏览器	ブラウザに従う	Browser default	Browsersprache	Del navegador
+search-placeholder	编号、中文或德文	番号、和文、独文	Number, English or German	Nummer oder Stichwort	Número, español o alemán
+search-book	检索全书	全文検索	Search the book	Buch durchsuchen	Buscar en el libro
+map-label	世界、思想、命题和语言	世界、思想、命題、言語	World, thought, proposition and language	Welt, Gedanke, Satz und Sprache	Mundo, pensamiento, proposición y lenguaje
+view	视图	表示	View	Ansicht	Vista
+network	网络图	ネットワーク図	Network	Netz	Red
+matrix	矩阵	行列	Matrix	Matrix	Matriz
+select-endpoints	按起点与终点选读	始点と終点で選ぶ	Select by source and target	Nach Start und Ziel wählen	Elegir por origen y destino
+row-column	行 → 列	行 → 列	Row → column	Zeile → Spalte	Fila → columna
+point-correspondence	逐点对应	点ごとの対応	Pointwise correspondence	Punktweise Zuordnung	Correspondencia punto por punto
+no-link	无此联结	結合なし	No such link	Keine solche Verbindung	No existe ese enlace
+zoom-level	放大本层	この層を拡大	Zoom in on this level	Diese Ebene vergrößern	Ampliar este nivel
+back-blocks	返回分块	ブロック表示に戻る	Back to blocks	Zurück zu den Blöcken	Volver a los bloques
+level-links	本层联结	この層の結合	Links at this level	Verbindungen dieser Ebene	Enlaces de este nivel
+selected-link	选中的联结：{0}	選択中の結合　{0}	Selected link · {0}	Ausgewählte Verbindung · {0}	Enlace elegido · {0}
+matrix-caption	矩阵中，行是起点，列是终点	行列では行が始点、列が終点を表します。	Rows mark sources and columns mark targets.	Die Zeile gibt den Startpunkt an, die Spalte den Zielpunkt.	La fila indica el origen y la columna, el destino.
+zoom-out	缩小	縮小	Zoom out	Verkleinern	Reducir
+read-network-position	按图中位置选读	図の位置から読む	Read by position in the network	Nach Position im Netz lesen	Leer por posición en la red
+proposition-reading	命题阅读	命題を読む	Read proposition	Satz lesen	Leer proposición
+german-original	德文原文	ドイツ語原文	German original	Deutscher Originaltext	Original alemán
+read-here	从这里读起	ここから読む	Read from here	Hier weiterlesen	Leer desde aquí
+preface	序言	序文	Preface	Vorwort	Prólogo
+map-edition	读图与版本	図と版について	Map and edition	Karte und Ausgabe	Mapa y edición
+world-language	世界与语言	世界と言語	World and language	Welt und Sprache	Mundo y lenguaje
+front-matter	献词 · 题辞 · 序言	献辞・題辞・序文	Dedication · Motto · Preface	Widmung · Motto · Vorwort	Dedicatoria · Epígrafe · Prólogo
+edition-description	1 至 2.01 沿用所给译文，其余各条为中文节译。	各命題には中国語の抄訳をもとにした日本語の短い訳を添えました。	These abridged English readings follow the Chinese summaries in this edition.	Die deutsche Ausgabe zeigt den Originaltext.	Las lecturas abreviadas en español se basan en las versiones resumidas en chino de esta edición.
+german-source	德文据 {0}，公式重新排版，插图参照 {1} 作示意性重绘。	ドイツ語原文には{0}を使用し、数式を組み直しました。挿図は{1}を参照した略図です。	The German text follows {0}. The formulas have been reset and the diagrams redrawn after {1}.	Der deutsche Text folgt {0}. Die Formeln wurden neu gesetzt, die Abbildungen nach {1} schematisch nachgezeichnet.	El texto alemán sigue {0}. Se han recompuesto las fórmulas y redibujado los esquemas según {1}.
+transcription	The Ludwig Wittgenstein Project 的 1922 年版转录	The Ludwig Wittgenstein Project による1922年版の転写	the Ludwig Wittgenstein Project transcription of the 1922 edition	der Transkription der Ausgabe von 1922 im Ludwig Wittgenstein Project	la transcripción de la edición de 1922 de The Ludwig Wittgenstein Project
+parallel-edition	Klement 对照本	Klement の対訳版	Klement’s parallel edition	der Parallelausgabe von Klement	la edición paralela de Klement
+language-name	简体中文	日本語	English	Deutsch	Español
+truth-letters	真假	真偽	TF	WF	VF
+system-language	跟随系统	システム設定	System default	Systemsprache	Del sistema
+clause-marks	,、，。	,、，。	,	,	,

@@ -1,0 +1,114 @@
+# Start with the existing signs. Trace their inputs, then read a result as the next input.
+6	language	p q nor
+6.001	language	inputs nor iterate
+6.002	language	nor outputs
+6.01	logic	p iterate outputs
+6.02	logic	p iterate count
+6.021	logic	iterate count
+6.022	logic	count conditions
+6.03	logic	iterate count outputs
+6.031	logic	iterate conditions
+# A tautology survives every change of the underlying facts.
+6.1	logic	p taut
+6.11	logic	taut conditions
+6.111	logic	p taut facts
+6.112	language	taut context
+6.113	picture	sign compare
+6.12	logic	p q taut shape
+6.1201	logic	p q entail
+6.1202	logic	p contradiction
+6.1203	logic	p taut conditions
+6.121	logic	taut inputs outputs
+6.122	picture	sign marks shape
+6.1221	logic	p q entail conditions
+6.1222	logic	taut facts gaps
+6.1223	picture	sign words
+6.1224	logic	p q entail shape
+6.123	logic	p contradiction conditions
+6.1231	logic	p taut
+6.1232	logic	taut conditions facts
+6.1233	world	facts gaps
+6.124	picture	sign names projection path
+# Follow the same proof from the space of possible inputs to its result.
+6.125	logic	taut conditions
+6.1251	logic	taut outputs
+6.126	logic	p taut inputs
+6.1261	logic	taut inputs outputs
+6.1262	logic	taut iterate outputs
+6.1263	picture	sign path compare
+6.1264	picture	sign projection compare
+6.1265	logic	taut shape
+6.127	language	taut all
+6.1271	logic	p q conjunction
+6.13	picture	path sign projection shape
+# Substitution replaces a sign while preserving its value. Retain the same operands.
+6.2	logic	p equal
+6.21	logic	equal conditions
+6.211	logic	p q entail context
+6.22	logic	equal shape
+6.23	logic	equal inputs outputs
+6.231	logic	p equal negate
+6.232	picture	sign pair names
+6.2321	logic	equal conditions
+6.2322	picture	pair names compare
+6.2323	logic	p equal
+6.233	picture	sign marks words
+6.2331	logic	iterate count
+6.234	logic	equal shape
+6.2341	logic	equal outputs
+6.24	logic	iterate equal inputs outputs
+6.241	logic	iterate count equal
+# A law constrains a description. Neither mesh may change which links hold.
+6.3	limit	law facts gaps
+6.31	picture	sign path compare
+6.32	limit	law shape
+6.321	limit	law layers
+6.3211	limit	law space
+6.33	world	space gaps
+6.34	limit	grid space
+6.341	limit	grid facts
+6.342	limit	triangles facts
+6.343	limit	grid layers
+6.3431	limit	grid object
+6.3432	limit	grid all
+6.35	limit	grid veil
+6.36	limit	law
+6.361	limit	law path
+6.3611	picture	path sign compare
+6.36111	picture	path sign projection ends
+6.362	world	space gaps
+6.363	limit	law facts
+6.3631	limit	law gaps
+6.36311	local	edge
+# Independence of two facts differs from the impossibility of p and its negation.
+6.37	logic	p q conditions
+6.371	limit	law facts
+6.372	limit	law boundary
+6.373	limit	eye facts
+6.374	limit	eye gaps
+6.375	logic	p contradiction
+6.3751	logic	p q conjunction conditions
+# Do not draw a value, will, death or deity as one more object in the network.
+6.4	language	all
+6.41	limit	facts boundary outside
+6.42	limit	sign boundary
+6.421	limit	outside
+6.422	local	edge ends
+6.423	limit	eye outside
+6.43	limit	facts boundary
+6.431	limit	boundary veil
+6.4311	limit	eye boundary
+6.4312	limit	eye outside
+6.432	limit	outside veil
+6.4321	world	facts
+6.44	limit	all
+6.45	limit	all boundary
+# Withdraw the reading marks. The final pass leaves the actual facts unchanged.
+6.5	limit	sign boundary
+6.51	limit	words boundary
+6.52	limit	facts outside
+6.521	limit	boundary veil
+6.522	limit	bare boundary
+6.53	picture	marks names projection
+6.54	limit	bare
+7	limit	silence

@@ -1,0 +1,180 @@
+# 1. Read the same world first as a whole, then by what holds, what is possible,
+# and what can change independently. The selected edge survives the turn to 2.
+1	world	all
+1.1	world	facts
+1.11	world	facts layers
+1.12	world	facts gaps
+1.13	world	space
+1.2	world	layers
+1.21	local	edge near
+# 2. Follow the link to its two endpoints, then explore the combinations
+# available to one endpoint. Identifying a possibility never asserts it.
+2	local	edge
+2.01	local	edge ends
+2.011	local	object near
+2.012	local	object near edge
+2.0121	local	object near space
+2.0122	local	object edge context
+2.0123	local	object near gaps
+2.01231	local	object shape
+2.0124	world	all gaps
+2.013	local	object space
+2.0131	local	object space near
+2.014	local	object near
+2.0141	local	object near shape
+# Simplicity, complexes and substance. Separate the permanent endpoints
+# from the variable links, then build up a configuration again.
+2.02	local	object
+2.0201	local	shape ends path
+2.021	local	object context
+2.0211	picture	words second compare
+2.0212	picture	sign path compare
+2.022	local	shape context
+2.023	local	shape object
+2.0231	local	shape ends edge
+2.0232	local	object
+2.0233	local	ends
+2.02331	local	ends near
+2.024	local	object context
+2.025	local	object shape edge
+2.0251	local	object shape space
+2.026	local	object shape context
+2.027	local	object
+2.0271	local	ends edge gaps
+2.0272	local	edge ends
+2.03	local	path ends
+2.031	local	edge path
+2.032	local	shape path
+2.033	local	shape gaps
+2.034	local	shape path context
+# Reassemble the whole, compare independent links, then return to reality as a whole.
+2.04	world	facts
+2.05	world	gaps
+2.06	world	facts gaps
+2.061	local	edge second
+2.062	local	edge second gaps
+2.063	world	all facts gaps
+# 2.1. The picturing path has physical links of its own. Look at the
+# elements and then their combination before introducing projection.
+2.1	picture	path sign
+2.11	picture	sign path space gaps
+2.12	picture	sign path shape
+2.13	picture	marks ends projection
+2.131	picture	marks pair
+2.14	picture	marks sign
+2.141	picture	sign context
+2.15	picture	sign path projection
+2.151	picture	sign path shape gaps
+2.1511	picture	path projection
+2.1512	picture	projection marks ends
+2.15121	picture	pair ends
+# Move from the complete inscription to a single correspondence and its endpoints.
+2.1513	recursion	sign projection
+2.1514	recursion	pair projection
+2.1515	recursion	projection ends
+# 2.16. The same shape can persist when truth changes. Show structure,
+# projection and comparison separately on the same two paths.
+2.16	picture	sign path shape
+2.161	picture	shape pair
+2.17	picture	shape projection compare
+2.171	picture	shape path context
+2.172	picture	sign shape
+2.173	picture	projection path compare
+2.174	picture	sign projection
+2.18	picture	shape sign path compare
+2.181	picture	shape projection
+2.182	picture	shape sign context
+2.19	picture	sign projection context
+2.2	picture	shape path sign
+2.201	picture	path sign gaps
+2.202	picture	path space
+2.203	picture	sign shape gaps
+2.21	picture	path sign compare
+2.22	picture	sign projection shape
+2.221	picture	sign projection path
+2.222	picture	path projection compare
+2.223	picture	sign path compare
+2.224	picture	sign
+2.225	picture	sign path compare gaps
+# 3. Trace thought as a logical picture. The coordinate grid in 3.032
+# makes the constraint on representable positions explicit.
+3	picture	path sign projection
+3.001	picture	edge sign
+3.01	picture	sign compare context
+3.02	picture	path sign gaps
+3.03	picture	sign shape
+3.031	world	space boundary
+3.032	limit	grid boundary
+3.0321	limit	grid law gaps
+3.04	picture	sign gaps compare
+3.05	picture	sign
+# From projected signs to inscriptions, then from inscriptions to names.
+3.1	picture	sign words
+3.11	picture	words projection path
+3.12	picture	sign words projection
+3.13	picture	sign projection shape
+3.14	language	marks sign inputs
+3.141	picture	sign marks shape
+3.142	picture	sign path words
+3.143	picture	sign words context
+3.1431	picture	sign marks
+3.1432	picture	sign marks projection edge
+3.144	picture	edge ends names
+3.2	picture	marks names projection
+3.201	picture	marks
+3.202	picture	marks names
+3.203	picture	names pair object
+3.21	picture	names marks path projection
+3.22	picture	names pair
+3.221	picture	names edge words
+3.23	picture	names marks projection
+3.24	picture	words path compare
+3.25	picture	sign shape marks
+3.251	picture	sign words shape
+3.26	picture	names object
+3.261	picture	names pair projection
+3.262	picture	marks context
+3.263	picture	names context projection
+# 3.3. A name belongs to an inscription. Hold a common component in
+# focus while its context expands to the expressions in which it occurs.
+3.3	picture	names sign context
+3.31	picture	marks sign shape
+3.311	picture	shape context
+3.312	picture	marks shape context
+3.313	picture	words context
+3.314	picture	names context
+3.315	picture	shape sign
+3.316	picture	marks context
+3.317	picture	sign marks context
+3.318	picture	sign inputs outputs
+# Separate a visible mark from the role fixed by its use.
+3.32	picture	marks
+3.321	picture	marks names context
+3.322	picture	names ends pair
+3.323	picture	words marks context
+3.324	picture	words pair
+3.325	picture	names shape context
+3.326	picture	marks context
+3.327	picture	marks context shape
+3.328	picture	marks pair
+# Syntax, argument positions and features invariant under a change of notation.
+3.33	picture	sign shape marks
+3.331	picture	shape marks projection
+3.332	picture	sign marks inputs
+3.333	picture	marks inputs outputs
+3.334	picture	marks projection shape
+3.34	picture	words sign shape
+3.341	picture	words shape context
+3.3411	picture	names pair context
+3.342	picture	marks shape
+3.3421	picture	object near context
+3.343	picture	words projection
+3.344	picture	words shape context
+3.3441	logic	p q negate disjunction
+3.3442	picture	sign shape marks
+# Give the sign a place in logical space, then read its projection as thought.
+3.4	picture	path space
+3.41	picture	sign grid
+3.411	picture	space grid gaps
+3.42	picture	sign path space context
+3.5	picture	sign words projection path

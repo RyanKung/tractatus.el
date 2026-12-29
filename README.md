@@ -2,17 +2,27 @@
 
 Read all 526 propositions of Wittgenstein’s *Tractatus Logico-Philosophicus* alongside one editable diagram. Cut an arrow six levels down, turn the page, then switch to the matrix. The same arrow is still missing.
 
-[Download for Apple Silicon](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.1/Tractatus-0.1.1-macOS-arm64.zip) · [Install with LispM App Store](#lispm-app-store) · [Keyboard shortcuts](#keyboard-shortcuts)
+[Download a release](#direct-download) · [Install with LispM App Store](#lispm-app-store) · [Keyboard shortcuts](#keyboard-shortcuts)
 
 ![Proposition 4.001 in the Mac app, with the network on the left and English and German readings on the right](docs/screenshots/network.png)
 
 ## Install
 
-### Standalone Mac app
+### Direct download
 
-On an **Apple Silicon Mac running macOS 15 or later**, [download the ZIP](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.1/Tractatus-0.1.1-macOS-arm64.zip), unzip it and move `Tractatus.app` to Applications. The book, GNU Emacs and LispM UI are bundled. The app works offline.
+Every [0.1.2 release](https://github.com/RyanKung/tractatus.el/releases/tag/v0.1.2) includes the book, five reading languages and LispM UI. No LispM Desktop installation is needed. You can read offline after installation.
 
-This build has an ad hoc signature and has not been notarized by Apple. [Gatekeeper may block the first launch](https://support.apple.com/102445). The [release page](https://github.com/RyanKung/tractatus.el/releases/tag/v0.1.1) includes a SHA-256 checksum and a detached GPG signature for the checksum file.
+| System | Download | How to open it |
+| --- | --- | --- |
+| Windows x64 | [ZIP](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.2/Tractatus-0.1.2-windows-x64.zip) | Extract the whole folder, then double-click `Tractatus.cmd`. GNU Emacs 30.2 is included. |
+| Debian 13 | [Debian package](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.2/Tractatus-0.1.2-all.deb) | Run `sudo apt install ./Tractatus-0.1.2-all.deb`, then open Tractatus from the application menu. APT installs graphical Emacs if needed. |
+| FreeBSD 15 amd64 | [FreeBSD package](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.2/tractatus-0.1.2.pkg) | As root, run `pkg install emacs` and `pkg add ./tractatus-0.1.2.pkg`. As your usual user, run `tractatus`. |
+| Other Linux and FreeBSD systems | [Portable tarball](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.2/Tractatus-0.1.2-unix.tar.gz) | Install GNU Emacs 30.1 or later, run `tar -xzf Tractatus-0.1.2-unix.tar.gz`, then `./Tractatus/tractatus`. |
+| macOS 15 or later on Apple Silicon | [Mac app](https://github.com/RyanKung/tractatus.el/releases/download/v0.1.2/Tractatus-0.1.2-macOS-arm64.zip) | Unzip and move `Tractatus.app` to Applications. GNU Emacs 31.1 is included. |
+
+The Mac build is ad hoc signed and has no Apple notarization. [Gatekeeper may block the first launch](https://support.apple.com/102445). The Windows launcher is unsigned. The release includes SHA-256 checksums and a detached GPG signature for the checksum file.
+
+On Unix, set `EMACS` to an alternate Emacs executable if needed. A graphical build with SVG support shows the diagrams. Run `tractatus -nw` for the text layout. For Chinese and Japanese, install a CJK font if your system lacks one.
 
 ### LispM App Store
 
@@ -57,7 +67,7 @@ The header arrows turn pages in printed order. The chapter numbers jump to the s
 | Tab / Return | Move to a control / activate it |
 | `g` / `q` | Redraw / leave the reader |
 
-The reader saves your place, language, view, selection, branch path and edits in `lispm-tractatus.eld`. The Mac app keeps this file in `~/Library/Application Support/com.github.ryankung.tractatus/`. In Emacs it lives under `user-emacs-directory`. For a temporary session, set `lispm-tractatus-state-file` to `nil` before opening the reader. Undo history lasts for the life of the buffer.
+The reader saves your place, language, view, selection, branch path and edits in `lispm-tractatus.eld`. The Mac app keeps this file in `~/Library/Application Support/com.github.ryankung.tractatus/`. The Windows ZIP uses `%LOCALAPPDATA%\tractatus`. Unix launchers use `$XDG_STATE_HOME/tractatus` or `~/.local/state/tractatus`. In an existing Emacs session the file lives under `user-emacs-directory`. For a temporary session, set `lispm-tractatus-state-file` to `nil` before opening the reader. Undo history lasts for the life of the buffer.
 
 ## Run from source
 
@@ -77,6 +87,14 @@ The reader loads the five editions, interface translations, topic links and visu
 ### Checks
 
 Run `make check` from the repository root with `LISPM_UI` set as above. The checks compile a temporary copy with warnings treated as errors, run Checkdoc and execute the ERT suite. They use GNU `timeout`. If your system installs it as `gtimeout`, use `make check TIMEOUT=gtimeout`.
+
+### Build for Linux, FreeBSD and Windows
+
+With `LISPM_UI` pointing to the checkout above, run `python3 packaging/build.py unix` to make the portable archive. On Debian run `sh packaging/debian.sh dist/Tractatus-0.1.2-unix.tar.gz` to build a package. On FreeBSD 15 amd64 with the full `emacs` package installed, run `sh packaging/freebsd.sh`.
+
+For Windows download the [full GNU Emacs 30.2 ZIP](https://ftp.gnu.org/gnu/emacs/windows/emacs-30/emacs-30.2.zip). Run `python3 packaging/build.py windows --runtime /path/to/emacs-30.2.zip`. The builder checks the [upstream SHA-256](https://ftp.gnu.org/gnu/emacs/windows/emacs-30/emacs-30.2-sha256sum.txt) before unpacking it.
+
+The [platform workflows](.github/workflows) test installed packages and launchers in disposable environments. The smoke test changes languages, edits one branch, checks its counterpart and jumps to the last proposition.
 
 ### Build the Mac app
 
